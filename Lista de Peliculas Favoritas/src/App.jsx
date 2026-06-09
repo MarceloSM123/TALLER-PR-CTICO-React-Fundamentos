@@ -1,13 +1,33 @@
 import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
-import heroImg from './assets/hero.png'
 import './App.css'
+
+// Parte 2 — Primer componente
+
+function Pelicula({ titulo }) {
+    return (
+        <div style={{ 
+            border: '1px solid gray', 
+            padding: '10px', 
+            margin: '5px' 
+        }}>
+            <p>{titulo}</p>
+        </div>
+    )
+}
 
 function App() {
 
   return (
-    <h1>Mis peliculas favoritas</h1>
+    <div>
+      <h1>Mis peliculas favoritas</h1>
+
+      {/* Aquí es donde usamos el componente Pelicula */}
+
+      <Pelicula titulo="El Padrino" />
+      <Pelicula titulo="El Padrino II" />
+      <Pelicula titulo="El Padrino III" />
+      
+    </div>
   )
 }
 

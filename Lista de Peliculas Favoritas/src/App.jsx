@@ -42,16 +42,30 @@ function Pelicula({ titulo }) {
 }
 
 function App() {
-
+ const peliculas = ['El Padrino', 'Inception', 'Toy Story', 'Pulp Fiction']
   return (
     <div>
-      <h1>Mis peliculas favoritas</h1>
-
+      {/* Parte 2 y parte 3 */}   
       {/* Aquí es donde usamos el componente Pelicula */}
 
-      <Pelicula titulo="El Padrino" />
+      {/* <Pelicula titulo="El Padrino" />
       <Pelicula titulo="El Padrino II" />
-      <Pelicula titulo="El Padrino III" />
+      <Pelicula titulo="El Padrino III" />  */}
+
+      <div style={{ maxWidth: '600px', margin: '0 auto', padding: '10px' }}>
+            <h1 style={{ textAlign: 'center', borderBottom: '4px solid gold', paddingBottom: '10px' }}>
+                🎬 Mis  Películas  Favoritas
+            </h1>
+
+            {peliculas.map((pelicula, indice) => (
+                <Pelicula key={indice} titulo={pelicula} />
+            ))}
+
+            <p >
+                Haz clic en cualquier película para marcarla como favorita ⭐
+            </p>
+        </div>
+    
       
     </div>
   )
